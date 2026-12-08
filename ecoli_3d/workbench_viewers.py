@@ -56,6 +56,7 @@ def get_viewers(ws_root) -> list:
     return [
         {
             "id": "ecoli-3d",   # kept: existing ui.analysis_tools_exclude configs refer to it
+            "icon": "cell",
             "title": "3D E. coli viewer",
             "description": (
                 "Open an interactive 3D molecular view of the cell — every "
